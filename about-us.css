@@ -169,7 +169,7 @@
   transition: all 0.1s ease-in-out;
 }
 
-button i {
+.btn button i {
   padding-left: 0.31rem;
   transition: all 0.2s ease-in-out;
 }
